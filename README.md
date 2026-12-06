@@ -3,10 +3,13 @@
 ## Business Analyst | Business Intelligence | Power BI | SQL | DAX | Data Modeling | MS in Business Analytics
 
 ### About Me
-- 🎓 Master's in Business Analytics 
-- 📊 Passionate about turning data into business insights
-- 🔍 Currently seeking Data Analyst / Business Analyst roles
-- 📍 Based in Chicago, IL 
+- 💼 Business Analyst with 6+ years of professional experience
+- 🎓 Master's in Business Analytics from Lewis University
+- 📊 Skilled in business intelligence, data analytics, and process improvement
+- 💡 Passionate about transforming complex data into actionable business insights
+- 🔍 Open to Business Analyst, BI Developer, and Data Analyst opportunities
+- 📍 Chicago, Illinois, USA
+
 
 ### Skills
 ![SQL](https://img.shields.io/badge/SQL-blue)
