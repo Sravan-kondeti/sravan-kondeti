@@ -19,4 +19,4 @@
 - 👥 [HR Analytics Dashboard](https://github.com/sravan-kondeti/HR-Analytics-Dashboard)
 
 ### Connect With Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?logo=linkedin&logoColor=white)](www.linkedin.com/in/sravankondeti)
+https://www.linkedin.com/in/sravankondeti/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BhSQwHJazSNS0AbJmcoWqdA%3D%3D
