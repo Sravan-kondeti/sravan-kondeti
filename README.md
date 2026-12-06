@@ -3,7 +3,7 @@
 ## Business Analytics Graduate | SQL | Power BI | Chicago, IL
 
 ### About Me
-- 🎓 Master's in Business Analytics (December 2025)
+- 🎓 Master's in Business Analytics 
 - 📊 Passionate about turning data into business insights
 - 🔍 Currently seeking Data Analyst / Business Analyst roles
 - 📍 Based in Chicago, IL 
