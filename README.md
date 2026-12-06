@@ -1,6 +1,6 @@
 # Hi, I'm Sravan Tej Reddy 👋
 
-## Business Analytics Graduate | SQL | Power BI | Chicago, IL
+## Business Analyst | Business Intelligence | Power BI | SQL | DAX | Data Modeling | MS in Business Analytics
 
 ### About Me
 - 🎓 Master's in Business Analytics 
